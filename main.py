@@ -8,6 +8,7 @@ from datetime import datetime
 bot = telebot.TeleBot(token=API_TOKEN)
 
 # Zyro telegram bot - Learning Git workflow
+# Practising Git branches with Zyro
 
 submitted_users = set()  # Set to store user IDs who have submitted feedback
 
